@@ -1,0 +1,22 @@
+ Alien Saver Reskin - Drop-in Instructions
+========================================
+
+1) Custom Logo
+   - Replace the placeholder image at: assets/logo.png
+   - Recommended size: ~800–1200px wide (transparent PNG). The game scales it automatically.
+
+2) Custom Font
+   - Put your .ttf file at: assets/fonts/AlienSaver.ttf
+   - The engine will use 'AlienSaver' first, then fall back to Google 'Bangers' or system fonts.
+
+3) Where it changed
+   - index.html: <title> set to "Alien Saver".
+   - base.css: @font-face for 'AlienSaver' and default font stack updated.
+   - engine.js: TitleScreen now draws the logo (assets/logo.png) and uses 'AlienSaver' font.
+   - game.js: Title screen text changed to "Alien Saver".
+
+4) Fallbacks
+   - If the logo or font is missing, the game still runs with default styling.
+
+5) Licensing
+   - Ensure you have the rights to use the logo and font you drop into /assets.
